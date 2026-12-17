@@ -6,6 +6,8 @@
   Aqui reúno alguns dos trabalhos acadêmicos e projetos pessoais que refletem o que venho aprendendo e construindo ao longo da graduação.
 </p>
 
+[![Email](https://img.shields.io/badge/Email-3B0A14??style=for-the-badge&logo=gmail&logoColor=white)](mailto:mariaquevedo.capanema@gmail.com)
+
 ---
 
 ### 𓏲ּ𝄢 TCC em andamento
@@ -17,3 +19,5 @@ Atualmente estou desenvolvendo meu TCC juntamente com o curso de Fisioterapia da
 Trata-se de um estudo de caráter exploratório, com abordagem quantitativa, que aplica técnicas de aprendizado não supervisionado em dados clínicos, funcionais e psicossociais, com implementação em Python. Os grupos formados serão interpretados por especialistas da área da saúde, com a expectativa de apoiar decisões clínicas e abordagens terapêuticas mais personalizadas.
 
 **Áreas envolvidas:** Ciência de Dados; Aprendizado de Máquina (não supervisionado); Clusterização; Informática em Saúde; Fisioterapia; Fatores Psicossociais da Dor.
+
+
