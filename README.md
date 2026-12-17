@@ -1,12 +1,14 @@
-<h1 align="center">⋰˚⋆ Olá!! Pode me chamar de Quevedo ⋆˚ঔ༅</h1>
 
+<h1 >⋰˚⋆ Olá!! Pode me chamar de Quevedo ⋆˚ঔ༅</h1>
 
-<p align="center">
+<p >
   Estudante do último ano de Ciência da Computação na Universidade Estadual do Oeste do Paraná (UNIOESTE).<br>
   Aqui reúno alguns dos trabalhos acadêmicos e projetos pessoais que refletem o que venho aprendendo e construindo ao longo da graduação.
 </p>
 
-### 🎓 TCC em andamento
+---
+
+### 𓏲ּ𝄢 TCC em andamento
 
 **Estratificação de pacientes com dor lombar crônica por meio de técnicas de clusterização considerando fatores psicossociais e funcionais**
 
