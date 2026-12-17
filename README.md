@@ -1,5 +1,5 @@
 
-<h1 >⋰˚⋆ Olá!! Pode me chamar de Quevedo ⋆˚ঔ༅</h1>
+<h1 >Olá!! Pode me chamar de Quevedo ⋆˚ঔ༅</h1>
 
 <p >
   Estudante do último ano de Ciência da Computação na Universidade Estadual do Oeste do Paraná (UNIOESTE).<br>
