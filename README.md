@@ -6,7 +6,7 @@
   Aqui reúno alguns dos trabalhos acadêmicos e projetos pessoais que refletem o que venho aprendendo e construindo ao longo da graduação.
 </p>
 
-[![Email](https://img.shields.io/badge/Email-3B0A14?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mariaquevedo.capanema@gmail.com)
+[![Email](https://img.shields.io/badge/Email-3B0A14??style=for-the-badge&logo=gmail&logoColor=white)](https://mail.google.com/mail/?view=cm&to=mariaquevedo.capanema@gmail.com)
 
 ---
 
