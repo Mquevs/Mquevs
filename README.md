@@ -6,7 +6,7 @@
   Aqui reúno alguns dos trabalhos acadêmicos e projetos pessoais que refletem o que venho aprendendo e construindo ao longo da graduação.
 </p>
 
-[![Email](https://img.shields.io/badge/Email-3B0A14??style=for-the-badge&logo=gmail&logoColor=white)](https://mail.google.com/mail/?view=cm&to=mariaquevedo.quevs@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-2A3F85??style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/maria-quevedo-quevs) [![Email](https://img.shields.io/badge/Email-3B0A14??style=for-the-badge&logo=gmail&logoColor=white)](https://mail.google.com/mail/?view=cm&to=mariaquevedo.quevs@gmail.com)
 
 ---
 
