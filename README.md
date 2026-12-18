@@ -18,6 +18,6 @@ Atualmente estou desenvolvendo meu TCC juntamente com o curso de Fisioterapia da
 
 Trata-se de um estudo de caráter exploratório, com abordagem quantitativa, que aplica técnicas de aprendizado não supervisionado em dados clínicos, funcionais e psicossociais, com implementação em Python. Os grupos formados serão interpretados por especialistas da área da saúde, com a expectativa de apoiar decisões clínicas e abordagens terapêuticas mais personalizadas.
 
-**Áreas envolvidas:** Ciência de Dados; Aprendizado de Máquina (não supervisionado); Clusterização; Informática em Saúde; Fisioterapia; Fatores Psicossociais da Dor.
+**Áreas envolvidas:** Ciência de Dados; Aprendizado de Máquina; Clusterização; Informática em Saúde; Fisioterapia; Fatores Psicossociais da Dor.
 
 
