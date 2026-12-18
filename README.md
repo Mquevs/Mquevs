@@ -14,7 +14,7 @@
 
 **Estratificação de pacientes com dor lombar crônica por meio de técnicas de clusterização considerando fatores psicossociais e funcionais**
 
-Atualmente estou desenvolvendo meu TCC juntamente com o curso de Fisioterapia da Unioeste, cujo objetivo é identificar perfis clínicos distintos de pacientes com dor lombar crônica, indo além das limitações de ferramentas tradicionais de estratificação de risco utilizadas atualmente na Fisioterapia.
+Atualmente estou desenvolvendo meu TCC juntamente com o curso de Fisioterapia da Unioeste, cujo objetivo é identificar perfis clínicos distintos de pacientes com dor lombar crônica (DLC), indo além das limitações de ferramentas tradicionais de estratificação de risco utilizadas atualmente na Fisioterapia, que classificam os pacientes em níveis de risco com base em um número restrito de variáveis, desconsiderando a multidimensionalidade da DLC.
 
 Trata-se de um estudo de caráter exploratório, com abordagem quantitativa, que aplica técnicas de aprendizado não supervisionado em dados clínicos, funcionais e psicossociais, com implementação em Python. Os grupos formados serão interpretados por especialistas da área da saúde, com a expectativa de apoiar decisões clínicas e abordagens terapêuticas mais personalizadas.
 
